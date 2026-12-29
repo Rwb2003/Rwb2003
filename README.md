@@ -9,12 +9,12 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://vercel.app" alt="GitHub Stats" />
-  <img src="https://vercel.app" alt="Top Languages" />
+  <img src="https://ghstats.dev" alt="GitHub Stats" />
+  <img src="https://ghstats.dev" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://herokuapp.com" alt="Streak Stats" />
+  <img src="https://demolab.com" alt="Streak Stats" />
 </p>
 
 ### 📈 Contribution Activity
