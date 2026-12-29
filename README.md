@@ -7,17 +7,14 @@
 
 ---
 
-### 📊 GitHub Stats
+### 🛠️ Technologies & Tools
 <p align="center">
-  <img src="https://ghstats.dev" alt="GitHub Stats" />
-  <img src="https://ghstats.dev" alt="Top Languages" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="VS Code" />
 </p>
 
+### 🔥 Contribution Streak
 <p align="center">
-  <img src="https://demolab.com" alt="Streak Stats" />
-</p>
-
-### 📈 Contribution Activity
-<p align="center">
-  <img src="https://vercel.app" alt="Activity Graph" />
+  <img src="https://herokuapp.com" alt="Streak Stats" />
 </p>
